@@ -1,0 +1,28 @@
+export const colors = [
+    '#958DF1',
+    '#F98181',
+    '#FBBC88',
+    '#FAF594',
+    '#70CFF8',
+    '#94FADB',
+    '#B9F18D',
+    '#C3E2C2',
+    '#EAEAEA',
+    '#FF80CA',
+    '#FF9580',
+    '#FFFF80',
+    '#958DF1',
+    '#F98181',
+    '#FBBC88',
+    '#FAF594',
+    '#70CFF8',
+    '#94FADB',
+    '#B9F18D',
+    '#C3E2C2',
+    '#EAEAEA',
+    '#FF80CA',
+    '#FF9580',
+    '#FFFF80',
+];
+
+export const getRandomColor = () => colors[Math.floor(Math.random() * colors.length)];

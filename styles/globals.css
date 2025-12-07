@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #ffffff;
+    --foreground: #020817;
+    /* slate-950 */
+
+    --primary: #0f172a;
+    /* slate-900 */
+    --primary-foreground: #f8fafc;
+    /* slate-50 */
+
+    --muted: #f1f5f9;
+    /* slate-100 */
+    --muted-foreground: #64748b;
+    /* slate-500 */
+
+    --accent: #f1f5f9;
+    /* slate-100 */
+    --accent-foreground: #0f172a;
+    /* slate-900 */
+
+    --border: #e2e8f0;
+    /* slate-200 */
+    --input: #e2e8f0;
+    /* slate-200 */
+    --ring: #020817;
+    /* slate-950 */
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: #020817;
+    /* slate-950 */
+    --foreground: #f8fafc;
+    /* slate-50 */
+
+    --primary: #f8fafc;
+    /* slate-50 */
+    --primary-foreground: #020817;
+    /* slate-950 */
+
+    --muted: #1e293b;
+    /* slate-800 */
+    --muted-foreground: #94a3b8;
+    /* slate-400 */
+
+    --accent: #1e293b;
+    /* slate-800 */
+    --accent-foreground: #f8fafc;
+    /* slate-50 */
+
+    --border: #1e293b;
+    /* slate-800 */
+    --input: #1e293b;
+    /* slate-800 */
+    --ring: #cbd5e1;
+    /* slate-300 */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* TipTap and other styles */
+.ProseMirror {
+  @apply outline-none min-h-[300px] p-4;
+}
+
+.ProseMirror p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  @apply text-muted-foreground pointer-events-none float-left h-0;
+}
+
+/* Live Cursors */
+.collaboration-cursor__caret {
+  position: relative;
+  margin-left: -1px;
+  margin-right: -1px;
+  border-left: 1px solid #0d0d0d;
+  border-right: 1px solid #0d0d0d;
+  word-break: normal;
+  pointer-events: none;
+}
+
+.collaboration-cursor__label {
+  position: absolute;
+  top: -1.4em;
+  left: -1px;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  user-select: none;
+  color: #fff;
+  padding: 0.1rem 0.3rem;
+  border-radius: 3px 3px 3px 0;
+  white-space: nowrap;
+}
