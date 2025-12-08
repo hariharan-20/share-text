@@ -7,7 +7,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "server": "npx ts-node -O '{\"module\":\"commonjs\"}' server/hocuspocus-server.ts"
+    "server": "npx ts-node -O '{\"module\":\"commonjs\"}' server/hocuspocus-server.ts",
+    "build:server": "tsc -p server/tsconfig.json",
+    "start:server": "node server/dist/hocuspocus-server.js"
   },
   "dependencies": {
     "@hocuspocus/extension-database": "^2.11.3",
